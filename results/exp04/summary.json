@@ -1,0 +1,9 @@
+{
+    "experiment": "exp04",
+    "parameters": 21571,
+    "trained_epochs": 38,
+    "best_epoch": 23,
+    "val_loss": 0.7698336243629456,
+    "val_accuracy": 0.7519841194152832,
+    "training_time_seconds": 42.04
+}

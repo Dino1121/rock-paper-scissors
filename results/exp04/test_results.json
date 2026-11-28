@@ -1,0 +1,8 @@
+{
+    "experiment": "exp04",
+    "test_samples": 372,
+    "test_loss": 0.6421927213668823,
+    "test_accuracy": 0.7204301357269287,
+    "correct_predictions": 268,
+    "incorrect_predictions": 104
+}

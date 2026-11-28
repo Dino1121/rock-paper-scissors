@@ -1,0 +1,29 @@
+﻿# Dataset
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+.env
+.conda/
+
+# IDE
+.vscode/
+.idea/
+
+# Model weights
+*.h5
+*.keras
+!results/exp04/best_model.h5
+
+# Temporary files
+*.tmp
+*.zip
+*.tar
+Thumbs.db
+.DS_Store
